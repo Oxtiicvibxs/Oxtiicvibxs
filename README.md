@@ -24,5 +24,5 @@
 
 | Project | What it is | Status |
 | :--- | :--- | :--- |
-| **[Oxtiicvibxs.github.io](https://github.com/Oxtiicvibxs/Oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | Live |
+| **[Oxtiicvibxs.github.io](https://oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | Live |
 | *Next Project (Coming Soon)* | Standalone browser tool / utility | In Progress |
