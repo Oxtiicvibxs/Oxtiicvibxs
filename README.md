@@ -18,6 +18,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ---
@@ -29,3 +30,4 @@
 | **[Oxtiicvibxs.github.io](https://github.com/Oxtiicvibxs/Oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | [Live App](https://oxtiicvibxs.github.io/) |
 | **[PixelForge](https://github.com/Oxtiicvibxs/pixel-forge)** | Instant browser pixel art & sprite animation studio | [Live App](https://oxtiicvibxs.github.io/pixel-forge/) |
 | **[SynthPad](https://github.com/Oxtiicvibxs/synth-pad)** | Instant 16-step browser beat maker & chiptune synth sequencer | [Live App](https://oxtiicvibxs.github.io/synth-pad/) |
+| **[RepoDoctor](https://github.com/Oxtiicvibxs/repo-doctor)** | Zero-dependency Python CLI repo auditor & secret scanner | [Python CLI](https://github.com/Oxtiicvibxs/repo-doctor#rocket-quick-start) |
