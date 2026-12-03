@@ -8,6 +8,7 @@
 - :globe_with_meridians: **Website:** [oxtiicvibxs.github.io](https://oxtiicvibxs.github.io)
 - :round_pushpin: **Location:** New Jersey
 - :rocket: **Currently building:** My personal site and my first wave of standalone open-source tools
+- :envelope: **Contact / Custom Packs ($5):** [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com)
 
 ---
 
@@ -37,3 +38,5 @@
 ## :video_game: Custom-Coded Add-Ons
 
 Browse my custom Minecraft Bedrock Edition Script API systems, JSON UI packs, and `.mcaddon` releases in **[Bedrock Add-Ons](https://github.com/Oxtiicvibxs/bedrock-addons)** ([Browse `addons/`](https://github.com/Oxtiicvibxs/bedrock-addons/tree/main/addons)).
+
+Want a custom-coded pack made for **$5**? Email [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com).
