@@ -24,5 +24,5 @@
 
 | Project | What it is | Status |
 | :--- | :--- | :--- |
-| **[Oxtiicvibxs.github.io](https://oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | Live |
-| *Next Project (Coming Soon)* | Standalone browser tool / utility | In Progress |
+| **[Oxtiicvibxs.github.io](https://github.com/Oxtiicvibxs/Oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | Live |
+| **[PixelForge](https://github.com/Oxtiicvibxs/pixel-forge)** | Instant browser pixel art & sprite animation studio | [Live App](https://oxtiicvibxs.github.io/pixel-forge/) |
