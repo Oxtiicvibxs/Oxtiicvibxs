@@ -31,3 +31,9 @@
 | **[PixelForge](https://github.com/Oxtiicvibxs/pixel-forge)** | Instant browser pixel art & sprite animation studio | [Live App](https://oxtiicvibxs.github.io/pixel-forge/) |
 | **[SynthPad](https://github.com/Oxtiicvibxs/synth-pad)** | Instant 16-step browser beat maker & chiptune synth sequencer | [Live App](https://oxtiicvibxs.github.io/synth-pad/) |
 | **[RepoDoctor](https://github.com/Oxtiicvibxs/repo-doctor)** | Zero-dependency Python CLI repo auditor & secret scanner | [Python CLI](https://github.com/Oxtiicvibxs/repo-doctor#rocket-quick-start) |
+
+---
+
+## :video_game: Custom-Coded Add-Ons
+
+Browse my custom Minecraft Bedrock Edition Script API systems, JSON UI packs, and `.mcaddon` releases in **[Bedrock Add-Ons](https://github.com/Oxtiicvibxs/bedrock-addons)** ([Browse `addons/`](https://github.com/Oxtiicvibxs/bedrock-addons/tree/main/addons)).
