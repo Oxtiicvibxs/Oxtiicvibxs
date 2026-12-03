@@ -24,5 +24,6 @@
 
 | Project | What it is | Status |
 | :--- | :--- | :--- |
-| **[Oxtiicvibxs.github.io](https://github.com/Oxtiicvibxs/Oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | Live |
+| **[Oxtiicvibxs.github.io](https://github.com/Oxtiicvibxs/Oxtiicvibxs.github.io)** | My personal website hosted on GitHub Pages | [Live App](https://oxtiicvibxs.github.io/) |
 | **[PixelForge](https://github.com/Oxtiicvibxs/pixel-forge)** | Instant browser pixel art & sprite animation studio | [Live App](https://oxtiicvibxs.github.io/pixel-forge/) |
+| **[SynthPad](https://github.com/Oxtiicvibxs/synth-pad)** | Instant 16-step browser beat maker & chiptune synth sequencer | [Live App](https://oxtiicvibxs.github.io/synth-pad/) |
