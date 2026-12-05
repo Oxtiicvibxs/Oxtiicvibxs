@@ -8,7 +8,7 @@
 - :globe_with_meridians: **Website:** [oxtiicvibxs.github.io](https://oxtiicvibxs.github.io)
 - :round_pushpin: **Location:** New Jersey
 - :rocket: **Currently building:** My personal site and my first wave of standalone open-source tools
-- :envelope: **Contact / Custom Packs ($5–$10, Cash App):** [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com)
+- :envelope: **Contact / Custom Packs ($5–$10, Cash App):** [oxtiicvibxs7078@gmail.com](mailto:oxtiicvibxs7078@gmail.com)
 
 ---
 
@@ -39,4 +39,4 @@
 
 Browse my custom Minecraft Bedrock Edition Script API systems, JSON UI packs, and `.mcaddon` releases in **[Bedrock Add-Ons](https://github.com/Oxtiicvibxs/bedrock-addons)** ([Browse `addons/`](https://github.com/Oxtiicvibxs/bedrock-addons/tree/main/addons)).
 
-Custom packs available via [Oxtiicvibxs7078@outlook.com](mailto:Oxtiicvibxs7078@outlook.com) — **$5** (up to 500 lines of code) or **$10** (unlimited lines of code). Payment via **Cash App only** for now.
+Custom packs available via [oxtiicvibxs7078@gmail.com](mailto:oxtiicvibxs7078@gmail.com) — **$5** (up to 500 lines of code) or **$10** (unlimited lines of code). Payment via **Cash App only** for now.
